@@ -616,36 +616,6 @@ button.nav-link {
   color: var(--muted);
 }
 
-.product-visual {
-  aspect-ratio: 4 / 5;
-  background: var(--mustard);
-  min-height: 16rem;
-}
-
-.product-visual.ledge {
-  background: linear-gradient(160deg, var(--mustard), color-mix(in srgb, var(--mustard) 65%, white), var(--cobalt));
-}
-
-.product-visual.drift {
-  background: linear-gradient(165deg, var(--cobalt), #3a4db8, var(--mustard));
-}
-
-.product-visual.threshold {
-  background: linear-gradient(20deg, var(--cream), var(--mustard), var(--cobalt));
-}
-
-.product-visual.ember {
-  background: linear-gradient(200deg, #1a2670, var(--cobalt), var(--mustard));
-}
-
-.product-visual.ring {
-  background: radial-gradient(circle at 40% 35%, var(--mustard), var(--cobalt) 72%);
-}
-
-.product-visual.vessel {
-  background: linear-gradient(135deg, var(--cream), var(--mustard), #8b1e2d33, var(--cobalt));
-}
-
 .product-type {
   margin: 0 0 0.4rem;
   font-size: 0.78rem;

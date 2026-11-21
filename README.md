@@ -14,7 +14,7 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 ## Layout
 
 - `index.html` — homepage
-- `pieces/` — catalog index, four listed pieces, and six placeholder product pages
+- `pieces/` — catalog index and four listed pieces
 - `styles.css` — shared styles + brand CSS variables
 
 ## Listed
@@ -27,16 +27,5 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 | 2x3 | `2x3` | WF-01 | Framed original pair |
 
 Suggested prices are marked on the pages and still need a check. Each listed piece uses a saved stand-in photo, captioned as not the item for sale. Dimensions are omitted.
-
-## Placeholder pieces
-
-| Name | Slug | Type |
-|------|------|------|
-| Ledge | `ledge` | Framed original |
-| Drift | `drift` | Framed original |
-| Threshold | `threshold` | Framed original |
-| Ember | `ember` | Framed original |
-| Ring | `ring` | Wall ornament |
-| Vessel | `vessel` | Wall vase |
 
 No fake checkout — Etsy shop link stubs to **WallfellowStore**.
