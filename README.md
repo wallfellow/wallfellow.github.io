@@ -29,3 +29,11 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 Suggested prices are marked on the pages and still need a check. Each listed piece uses a saved stand-in photo, captioned as not the item for sale. Dimensions are omitted.
 
 No fake checkout — Etsy shop link stubs to **WallfellowShop**.
+
+## Cache busting
+
+Every page links `styles.css?v=YYYYMMDD`. When you change `styles.css`, bump that version in all HTML files, or browsers can show new pages with old styles:
+
+```bash
+sed -i -E 's#styles\.css\?v=[0-9]+#styles.css?v=NEWDATE#' index.html pieces/*.html
+```
