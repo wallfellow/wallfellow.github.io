@@ -14,7 +14,7 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 ## Layout
 
 - `index.html` — homepage
-- `pieces/` — catalog index and four listed pieces
+- `pieces/` — catalog index, one listed piece and three hidden pieces
 - `styles.css` — shared styles + brand CSS variables
 
 ## Listed
@@ -22,11 +22,16 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 | Name | Slug | SKU | Type |
 |------|------|-----|------|
 | Konica Autoreflex TC with Soligor 28-80mm Zoom | `konica` | WF-S02 | shelf bits |
+
+## Hidden (not linked, noindex)
+
+Pages kept in `pieces/` but removed from the catalog until they have real photos, a checked price and an Etsy listing. To show one again, add its card back to `pieces/index.html` and remove its `robots` noindex tag.
+
+| Name | Slug | SKU | Type |
+|------|------|-----|------|
 | Midcentury Ceramic Novelty Ashtray | `ashtray` | WF-S01 | shelf bits |
 | Coffee | `coffee` | WF-02 | Framed original |
 | 2x3 | `2x3` | WF-01 | Framed original pair |
-
-Suggested prices are marked on the pages and still need a check. Each listed piece uses a saved stand-in photo, captioned as not the item for sale. Dimensions are omitted.
 
 No fake checkout — Etsy shop link stubs to **WallfellowShop**.
 
