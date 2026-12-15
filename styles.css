@@ -609,6 +609,23 @@ button.nav-link {
   background: var(--cream);
 }
 
+.product-gallery {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.product-gallery img {
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+  display: block;
+  background: var(--cream);
+}
+
 .product-caption {
   margin: 0.7rem 0 0;
   max-width: 28rem;

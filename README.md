@@ -21,11 +21,11 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 
 | Name | Slug | SKU | Type |
 |------|------|-----|------|
-| Vintage Konica 35mm Film Camera | `konica` | WF-S02 | shelf bits |
+| Konica Autoreflex TC with Soligor 28-80mm Zoom | `konica` | WF-S02 | shelf bits |
 | Midcentury Ceramic Novelty Ashtray | `ashtray` | WF-S01 | shelf bits |
 | Coffee | `coffee` | WF-02 | Framed original |
 | 2x3 | `2x3` | WF-01 | Framed original pair |
 
 Suggested prices are marked on the pages and still need a check. Each listed piece uses a saved stand-in photo, captioned as not the item for sale. Dimensions are omitted.
 
-No fake checkout — Etsy shop link stubs to **WallfellowStore**.
+No fake checkout — Etsy shop link stubs to **WallfellowShop**.
