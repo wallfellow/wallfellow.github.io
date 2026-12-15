@@ -512,40 +512,23 @@ button.nav-link {
 }
 
 .piece-swatch {
-  aspect-ratio: 4 / 5;
-  background: linear-gradient(
-    160deg,
-    var(--mustard) 0%,
-    color-mix(in srgb, var(--mustard) 70%, var(--cream)) 45%,
-    var(--cobalt) 100%
-  );
+  aspect-ratio: 1 / 1;
+  background: color-mix(in srgb, var(--mustard) 14%, var(--cream));
   margin-bottom: 0.85rem;
-  transition: transform 0.35s ease;
-}
-
-.piece-grid a:nth-child(2) .piece-swatch {
-  background: linear-gradient(165deg, var(--cobalt) 0%, #3a4db8 55%, var(--mustard) 100%);
-}
-
-.piece-grid a:nth-child(3) .piece-swatch {
-  background: linear-gradient(20deg, var(--cream) 0%, var(--mustard) 55%, var(--cobalt) 100%);
-}
-
-.piece-grid a:nth-child(4) .piece-swatch {
-  background: linear-gradient(200deg, #1a2670 0%, var(--cobalt) 40%, var(--mustard) 100%);
-}
-
-.piece-grid a:nth-child(5) .piece-swatch {
-  background: radial-gradient(circle at 40% 35%, var(--mustard) 0%, var(--cobalt) 70%);
-}
-
-.piece-grid a:nth-child(6) .piece-swatch {
-  background: linear-gradient(135deg, var(--cream) 10%, var(--mustard) 45%, #8b1e2d22 70%, var(--cobalt) 100%);
-}
-
-.piece-swatch.has-photo {
-  background: var(--cream);
   overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
+}
+
+/* Pieces without a photo yet */
+.piece-swatch:not(.has-photo)::after {
+  content: "Photo soon";
+  font-size: 0.8rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
 }
 
 .piece-swatch img {
