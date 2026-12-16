@@ -731,3 +731,40 @@ button.nav-link {
   border: 0;
   border-radius: 12px;
 }
+
+/* —— About —— */
+.about-body {
+  margin-top: 0.5rem;
+  max-width: 34rem;
+}
+
+.about-body p {
+  margin: 0 0 1.1rem;
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+.about-body .about-lede {
+  margin: 0 0 1.1rem;
+  font-weight: 400;
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 3.5vw, 2rem);
+  line-height: 1.25;
+  color: var(--cobalt);
+}
+
+.about-heading {
+  margin: 2.25rem 0 0.75rem;
+  font-family: var(--font-display);
+  font-weight: 400;
+  font-size: 1.5rem;
+  color: var(--cobalt);
+}
+
+.about-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 0.4rem;
+}
