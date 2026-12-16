@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200" fill="none">
+  <!-- Festive graph paper (A+B): cobalt lines, red/green stars at major intersections. Seamless 200×200. -->
+  <g stroke="#213293" stroke-linecap="square">
+    <g stroke-width="1.25" opacity="0.72">
+      <path d="M20 0v200M40 0v200M60 0v200M80 0v200M120 0v200M140 0v200M160 0v200M180 0v200"/>
+      <path d="M0 20h200M0 40h200M0 60h200M0 80h200M0 120h200M0 140h200M0 160h200M0 180h200"/>
+    </g>
+    <g stroke-width="2.25" opacity="0.95">
+      <path d="M0 0v200M100 0v200M200 0v200"/>
+      <path d="M0 0h200M0 100h200M0 200h200"/>
+    </g>
+  </g>
+  <path transform="translate(0 0) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#B3242B"/>
+  <path transform="translate(100 0) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#2F8A4E"/>
+  <path transform="translate(200 0) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#B3242B"/>
+  <path transform="translate(0 100) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#2F8A4E"/>
+  <path transform="translate(100 100) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#B3242B"/>
+  <path transform="translate(200 100) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#2F8A4E"/>
+  <path transform="translate(0 200) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#B3242B"/>
+  <path transform="translate(100 200) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#2F8A4E"/>
+  <path transform="translate(200 200) rotate(0)" d="M0.0 -7.0L1.9 -2.5L6.7 -2.2L3.0 1.0L4.1 5.7L0.0 3.1L-4.1 5.7L-3.0 1.0L-6.7 -2.2L-1.9 -2.5Z" fill="#B3242B"/>
+</svg>
