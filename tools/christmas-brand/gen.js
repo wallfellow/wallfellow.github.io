@@ -345,7 +345,6 @@ function thanksgivingCover() {
   return `<rect width="1024" height="1024" fill="${C.mustard}"/>
   <g opacity="0.16"><g transform="scale(${1024 / 480})">${inner}</g></g>
   <g transform="translate(${512 - mk / 2} ${410 - mk / 2})">${wfMark(m, false, mk)}</g>
-  <circle cx="${512 + mk / 2 - 6}" cy="${410 - mk / 2 + 6}" r="26" fill="${C.deepRed}"/>
   <path d="${line1.d}" fill="${C.cobalt}"/>
   <path d="${line2.d}" fill="${C.cobalt}"/>`;
 }
