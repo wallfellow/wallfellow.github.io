@@ -14,6 +14,7 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 ## Layout
 
 - `index.html` — homepage
+- `about/` — About Us page
 - `playlists/` — Spotify playlists page
 - `pieces/` — catalog index, two listed pieces and two hidden pieces
 - `styles.css` — shared styles + brand CSS variables
