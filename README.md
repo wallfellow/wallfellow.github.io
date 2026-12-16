@@ -16,7 +16,7 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 - `index.html` — homepage
 - `about/` — About Us page
 - `playlists/` — Spotify playlists page, one tile per playlist (covers in `assets/playlists/`)
-- `pieces/` — catalog index, two listed pieces and two hidden pieces
+- `pieces/` — catalog index, four listed pieces and one hidden piece
 - `styles.css` — shared styles + brand CSS variables
 - `assets/brand/christmas/` — Christmas brand variants (Holly and Festive); see its README
 
@@ -24,6 +24,8 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 
 | Name | Slug | SKU | Type |
 |------|------|-----|------|
+| Coffee | `coffee` | WF-02 | Framed original |
+| Untitled Cafe & Bistro | `untitled` | WF-03 | Framed original |
 | Konica Autoreflex TC with Soligor 28-80mm Zoom | `konica` | WF-S02 | shelf bits |
 | Midcentury Kenmar Alligator Ashtray | `ashtray` | WF-S01 | shelf bits |
 
@@ -33,7 +35,6 @@ Pages kept in `pieces/` but removed from the catalog until they have real photos
 
 | Name | Slug | SKU | Type |
 |------|------|-----|------|
-| Coffee | `coffee` | WF-02 | Framed original |
 | 2x3 | `2x3` | WF-01 | Framed original pair |
 
 No fake checkout — Etsy shop link stubs to **WallfellowShop**.
