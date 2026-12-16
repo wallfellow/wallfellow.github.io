@@ -1,0 +1,13 @@
+{
+  "name": "wallfellow-christmas-brand",
+  "private": true,
+  "description": "Generates the Wallfellow Christmas brand assets in assets/brand/christmas/",
+  "scripts": {
+    "build": "node gen.js out ../../assets/brand/memphis-squiggle-cobalt.svg ../../assets/brand/graph-paper-cobalt.svg ../../assets/brand/dot-grid-cobalt.svg && for f in $(find out -name '*.svg'); do rsvg-convert \"$f\" -o \"${f%.svg}.png\"; done"
+  },
+  "dependencies": {
+    "@fontsource/figtree": "^5.3.1",
+    "@fontsource/instrument-serif": "^5.3.1",
+    "opentype.js": "^2.0.2"
+  }
+}

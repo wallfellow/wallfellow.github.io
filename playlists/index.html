@@ -38,23 +38,44 @@
       >
 
       <!--
-        To show a playlist on this page, copy its ID from the Spotify share
-        link (open.spotify.com/playlist/<ID>) and add an item like this:
-
-        <ul class="playlist-list">
-          <li>
-            <iframe
-              class="playlist-embed"
-              title="PLAYLIST NAME on Spotify"
-              src="https://open.spotify.com/embed/playlist/<ID>"
-              width="100%"
-              height="352"
-              allow="encrypted-media"
-              loading="lazy"
-            ></iframe>
-          </li>
-        </ul>
+        One tile per playlist, newest first. Same card as the Pieces catalog.
+        The small line under the name is the month and year it was made.
+        Covers live in assets/playlists/ (square JPG, ~800px).
       -->
+      <ul class="piece-grid">
+        <li>
+          <a
+            href="https://open.spotify.com/playlist/1DldGM8uFLqYeq2XAoo9i0"
+            rel="noopener noreferrer"
+          >
+            <div class="piece-swatch has-photo">
+              <img
+                src="../assets/playlists/a-very-wallfellow-christmas.jpg"
+                alt="Red Christmas ornament with the Wf monogram hanging on a pine green background"
+                loading="lazy"
+              />
+            </div>
+            <h2 class="piece-name">A Very Wallfellow Christmas</h2>
+            <p class="piece-meta">December 2026</p>
+          </a>
+        </li>
+        <li>
+          <a
+            href="https://open.spotify.com/playlist/7llLSOZeUAIC7IgCAZxfHd"
+            rel="noopener noreferrer"
+          >
+            <div class="piece-swatch has-photo">
+              <img
+                src="../assets/playlists/wallfellow-thanksgiving.jpg"
+                alt="Cobalt Wf monogram on mustard with scattered Memphis shapes"
+                loading="lazy"
+              />
+            </div>
+            <h2 class="piece-name">Wallfellow Thanksgiving</h2>
+            <p class="piece-meta">November 2026</p>
+          </a>
+        </li>
+      </ul>
     </main>
 
     <footer class="site-footer">

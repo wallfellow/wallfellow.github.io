@@ -15,9 +15,10 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 
 - `index.html` — homepage
 - `about/` — About Us page
-- `playlists/` — Spotify playlists page
+- `playlists/` — Spotify playlists page, one tile per playlist (covers in `assets/playlists/`)
 - `pieces/` — catalog index, two listed pieces and two hidden pieces
 - `styles.css` — shared styles + brand CSS variables
+- `assets/brand/christmas/` — Christmas brand variants (Holly and Festive); see its README
 
 ## Listed
 
@@ -44,3 +45,12 @@ Every page links `styles.css?v=YYYYMMDD`. When you change `styles.css`, bump tha
 ```bash
 sed -i -E 's#styles\.css\?v=[0-9]+#styles.css?v=NEWDATE#' index.html pieces/*.html
 ```
+
+## Playlists
+
+Newest first. To add one, copy a `<li>` in `playlists/index.html`, set the Spotify link, the name, the month and year it was made, and a square cover (~800px JPG) in `assets/playlists/`.
+
+| Name | Month | Spotify |
+|------|-------|---------|
+| A Very Wallfellow Christmas | December 2026 | `1DldGM8uFLqYeq2XAoo9i0` |
+| Wallfellow Thanksgiving | November 2026 | `7llLSOZeUAIC7IgCAZxfHd` |

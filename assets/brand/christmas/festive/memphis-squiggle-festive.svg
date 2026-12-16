@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="480" viewBox="0 0 480 480" fill="none">
+  <!-- Festive Memphis tile (A+B): cobalt base + holly red / leaf green festive shapes. Seamless, 480×480. -->
+  <g fill="#213293" stroke="#213293">
+    <circle cx="64" cy="40" r="15" stroke="none"/>
+    
+    <path d="M260 28c8 12 24 10 28 26s-12 20-6 34" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <path d="M380 28l12 14-12 14 12 14" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+
+    <path d="M48 108h22v22" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="142" y="108" width="8" height="22" transform="rotate(-14 146 119)" stroke="none"/>
+    
+    <rect x="310" y="106" width="26" height="26" transform="rotate(-8 323 119)" stroke="none"/>
+    <path d="M400 106c-4 12 8 16 6 28" stroke-width="9" stroke-linecap="round" fill="none"/>
+
+    <path d="M80 176l12 14-12 14 12 14" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+    <path d="M270 188h22v22" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="370" y="188" width="8" height="22" transform="rotate(12 374 199)" stroke="none"/>
+
+    <rect x="50" y="266" width="24" height="24" transform="rotate(12 62 278)" stroke="none"/>
+    <path d="M138 264c9 12 24 9 28 24s-12 18-7 32" stroke-width="9" stroke-linecap="round" fill="none"/>
+    <circle cx="260" cy="280" r="7" stroke="none"/>
+    <path d="M330 262l14 16-14 16 14 16" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    
+
+    <path d="M56 348h22v22" stroke-width="11" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <rect x="146" y="350" width="8" height="20" transform="rotate(16 150 360)" stroke="none"/>
+    <circle cx="226" cy="360" r="14" stroke="none"/>
+    
+    <path d="M392 348c6 12 20 9 26 24" stroke-width="9" stroke-linecap="round" fill="none"/>
+
+    
+    <path d="M146 424l12 14-12 14 12 14" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+    <path d="M240 424c8 12 24 10 28 24" stroke-width="10" stroke-linecap="round" fill="none"/>
+    <rect x="340" y="426" width="24" height="24" transform="rotate(6 352 438)" stroke="none"/>
+    <path d="M410 428h18v18" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+  </g>
+  <g>
+    <path transform="translate(163 39)" d="M0 0L16.0 0.0M9.3 0.0l3.7 -3.5M9.3 0.0l3.7 3.5M0 0L8.0 13.9M4.6 8.0l4.9 1.5M4.6 8.0l-1.1 5.0M0 0L-8.0 13.9M-4.6 8.0l1.1 5.0M-4.6 8.0l-4.9 1.5M0 0L-16.0 0.0M-9.3 0.0l-3.7 3.5M-9.3 0.0l-3.7 -3.5M0 0L-8.0 -13.9M-4.6 -8.0l-4.9 -1.5M-4.6 -8.0l1.1 -5.0M0 0L8.0 -13.9M4.6 -8.0l-1.1 -5.0M4.6 -8.0l4.9 -1.5" stroke="#B3242B" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path transform="translate(230 120) rotate(8)" d="M0.0 -13.0L3.4 -4.7L12.4 -4.0L5.6 1.8L7.6 10.5L0.0 5.9L-7.6 10.5L-5.6 1.8L-12.4 -4.0L-3.4 -4.7Z" fill="#2F8A4E"/>
+    <g transform="translate(180 206)">
+    <circle cx="0" cy="1.56" r="2.6" fill="none" stroke="#213293" stroke-width="1.04" transform="translate(0 -18.2)"/>
+    <rect x="-3.25" y="-15.860000000000001" width="6.5" height="3.6400000000000006" rx="0.65" fill="#2F8A4E"/>
+    <circle r="13" fill="#B3242B"/></g>
+    <path transform="translate(410 278)" d="M0 0L15.0 0.0M8.7 0.0l3.5 -3.3M8.7 0.0l3.5 3.3M0 0L7.5 13.0M4.4 7.5l4.6 1.4M4.4 7.5l-1.1 4.7M0 0L-7.5 13.0M-4.3 7.5l1.1 4.7M-4.3 7.5l-4.6 1.4M0 0L-15.0 0.0M-8.7 0.0l-3.5 3.3M-8.7 0.0l-3.5 -3.3M0 0L-7.5 -13.0M-4.4 -7.5l-4.6 -1.4M-4.4 -7.5l1.1 -4.7M0 0L7.5 -13.0M4.3 -7.5l-1.1 -4.7M4.3 -7.5l4.6 -1.4" stroke="#2F8A4E" stroke-width="4" stroke-linecap="round" fill="none"/>
+    <path transform="translate(318 360) rotate(-6)" d="M0.0 -16.0L4.2 -5.8L15.2 -4.9L6.8 2.2L9.4 12.9L0.0 7.2L-9.4 12.9L-6.8 2.2L-15.2 -4.9L-4.2 -5.8Z" fill="#B3242B"/>
+    <g transform="translate(72 444)"><g transform="rotate(-155)"><path d="M0 0 Q3.6 -1.8 7.3 -5.2 Q10.4 -3.4 13.5 -6.2 Q16.6 -3.3 19.8 -4.8 Q22.9 -2.2 26 0 Q22.9 2.2 19.8 4.8 Q16.6 3.3 13.5 6.2 Q10.4 3.4 7.3 5.2 Q3.6 1.8 0.0 0.0 Z" fill="#2F8A4E"/><path d="M1.56 0 L23.400000000000002 0" stroke="rgba(0,0,0,0.18)" stroke-width="0.9" stroke-linecap="round"/></g><g transform="rotate(-25)"><path d="M0 0 Q3.6 -1.8 7.3 -5.2 Q10.4 -3.4 13.5 -6.2 Q16.6 -3.3 19.8 -4.8 Q22.9 -2.2 26 0 Q22.9 2.2 19.8 4.8 Q16.6 3.3 13.5 6.2 Q10.4 3.4 7.3 5.2 Q3.6 1.8 0.0 0.0 Z" fill="#2F8A4E"/><path d="M1.56 0 L23.400000000000002 0" stroke="rgba(0,0,0,0.18)" stroke-width="0.9" stroke-linecap="round"/></g>
+    <circle cx="-4.095" cy="1.365" r="3.9" fill="#B3242B"/>
+    <circle cx="4.095" cy="1.365" r="3.9" fill="#B3242B"/>
+    <circle cx="0" cy="-2.925" r="3.9" fill="#B3242B"/></g>
+  </g>
+</svg>
