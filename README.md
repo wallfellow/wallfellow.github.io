@@ -16,7 +16,7 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 - `index.html` — homepage
 - `about/` — About Us page
 - `playlists/` — Spotify playlists page, one tile per playlist (covers in `assets/playlists/`)
-- `pieces/` — catalog index, four listed pieces and one hidden piece
+- `pieces/` — catalog index, five listed pieces and one hidden piece
 - `styles.css` — shared styles + brand CSS variables
 - `assets/brand/christmas/` — Christmas brand variants (Holly and Festive); see its README
 
@@ -24,6 +24,7 @@ Then open [http://127.0.0.1:8765/](http://127.0.0.1:8765/).
 
 | Name | Slug | SKU | Type |
 |------|------|-----|------|
+| Figure Drawing | `figure` | WF-04 | Framed original |
 | Coffee | `coffee` | WF-02 | Framed original |
 | Untitled Cafe & Bistro | `untitled` | WF-03 | Framed original |
 | Konica Autoreflex TC with Soligor 28-80mm Zoom | `konica` | WF-S02 | shelf bits |
