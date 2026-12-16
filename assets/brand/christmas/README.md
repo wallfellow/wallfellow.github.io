@@ -30,3 +30,13 @@ cd tools/christmas-brand
 npm install
 npm run build   # writes to tools/christmas-brand/out/
 ```
+
+## Playlist covers
+
+`cover.js` makes a cover for any playlist in the same style. `classic` is the year-round mustard and cobalt look (Thanksgiving); `holly` and `festive` are the Christmas ornament.
+
+```bash
+node cover.js --style classic --kicker "Wallfellow" --title "January" --out ../../assets/playlists/wallfellow-january
+```
+
+Writes `.svg`, `.png` and a `.jpg` that fits Spotify's 256 KB cover limit. Long titles shrink to fit.

@@ -3,14 +3,16 @@ const fs = require("fs");
 const path = require("path");
 const opentype = require("opentype.js");
 
-const OUT = process.argv[2] || "out";
-fs.mkdirSync(OUT, { recursive: true });
+const MAIN = require.main === module;
+const OUT = MAIN ? process.argv[2] || "out" : null;
+if (MAIN) fs.mkdirSync(OUT, { recursive: true });
+const BRAND = path.join(__dirname, "../../assets/brand/");
 
 const load = (p) => {
   const b = fs.readFileSync(p);
   return opentype.parse(b.buffer.slice(b.byteOffset, b.byteOffset + b.byteLength));
 };
-const FS = "node_modules/@fontsource/";
+const FS = path.join(__dirname, "node_modules/@fontsource/") + "/";
 const F = {
   serif: load(FS + "instrument-serif/files/instrument-serif-latin-400-normal.woff"),
   italic: load(FS + "instrument-serif/files/instrument-serif-latin-400-italic.woff"),
@@ -50,6 +52,12 @@ function text(str, font, size, x, y, { anchor = "middle", ls = -0.02 } = {}) {
     cx += adv[i];
   });
   return { d: p.toPathData(2), width: w, bbox: p.getBoundingBox() };
+}
+
+// Shrink to fit maxW.
+function fitText(str, font, size, x, y, maxW, opts) {
+  const w = text(str, font, size, x, y, opts).width;
+  return text(str, font, w > maxW ? (size * maxW) / w : size, x, y, opts);
 }
 
 // Visually centre text inside a box (uses glyph bbox, not baseline metrics).
@@ -212,7 +220,7 @@ function avatar(m, festive) {
 }
 
 // ---------- patterns ----------
-const memphisSrc = fs.readFileSync(process.argv[3], "utf8");
+const memphisSrc = fs.readFileSync((MAIN && process.argv[3]) || BRAND + "memphis-squiggle-cobalt.svg", "utf8");
 function recolourMemphis(color) {
   return memphisSrc.replace(/#213293/g, color).replace(/cobalt #[0-9a-f]+/i, "Christmas colourway");
 }
@@ -240,8 +248,8 @@ function festiveMemphis() {
   ].join("\n    ");
   return s.replace("</svg>", `  <g>\n    ${add}\n  </g>\n</svg>`);
 }
-const graphSrc = fs.readFileSync(process.argv[4], "utf8");
-const dotsSrc = fs.readFileSync(process.argv[5], "utf8");
+const graphSrc = fs.readFileSync((MAIN && process.argv[4]) || BRAND + "graph-paper-cobalt.svg", "utf8");
+const dotsSrc = fs.readFileSync((MAIN && process.argv[5]) || BRAND + "dot-grid-cobalt.svg", "utf8");
 function festiveDots() {
   // Every dot cobalt, except a diagonal run of red and green ones.
   let i = 0;
@@ -305,7 +313,7 @@ function cardBack(v) {
 }
 
 // ---------- playlist covers (1024) ----------
-function christmasCover(v) {
+function christmasCover(v, kicker = "A Very Wallfellow", title = "Christmas") {
   const isA = v === "a";
   const bg = isA ? C.pine : C.mustard;
   const body = isA ? C.holly : C.cobalt;
@@ -319,8 +327,8 @@ function christmasCover(v) {
   ].map(([x, y, rr], i) => (i % 3 === 2 ? star(x, y, rr * 0.8, ink, i * 9) : snowflake(x, y, rr, ink, Math.max(3, rr * 0.16)))).join("");
   const wf = centredText("Wf", F.serif, 300, cx, cy + 8);
   const capW = 120, capH = 62, capY = cy - r - capH + 14;
-  const line1 = text("A Very Wallfellow", F.italic, 74, 512, 838, { ls: 0 });
-  const line2 = text("Christmas", F.serif, 128, 512, 952);
+  const line1 = fitText(kicker, F.italic, 74, 512, 838, 880, { ls: 0 });
+  const line2 = fitText(title, F.serif, 128, 512, 952, 900);
   const sheen = `<path d="M${cx - r * 0.62} ${cy - r * 0.35} A ${r * 0.78} ${r * 0.78} 0 0 1 ${cx - r * 0.18} ${cy - r * 0.74}" stroke="${C.cream}" stroke-opacity="0.28" stroke-width="22" stroke-linecap="round"/>`;
   const sprig = isA ? holly(cx + 70, capY + 10, 70, C.cream, C.gold, "rgba(0,0,0,0.12)") : holly(cx + 70, capY + 10, 70, C.leaf, C.holly);
   return `<rect width="1024" height="1024" fill="${bg}"/>
@@ -336,12 +344,12 @@ function christmasCover(v) {
   <path d="${line1.d}" fill="${ink}"/>
   <path d="${line2.d}" fill="${ink}"/>`;
 }
-function thanksgivingCover() {
+function thanksgivingCover(kicker = "Wallfellow", title = "Thanksgiving") {
   const inner = memphisSrc.replace(/<svg[^>]*>/, "").replace("</svg>", "").replace(/<!--[\s\S]*?-->/, "");
   const mk = 400;
   const m = { bg: C.cobalt, fg: C.mustard };
-  const line1 = text("Wallfellow", F.italic, 80, 512, 838, { ls: 0 });
-  const line2 = text("Thanksgiving", F.serif, 124, 512, 952);
+  const line1 = fitText(kicker, F.italic, 80, 512, 838, 880, { ls: 0 });
+  const line2 = fitText(title, F.serif, 124, 512, 952, 900);
   return `<rect width="1024" height="1024" fill="${C.mustard}"/>
   <g opacity="0.16"><g transform="scale(${1024 / 480})">${inner}</g></g>
   <g transform="translate(${512 - mk / 2} ${410 - mk / 2})">${wfMark(m, false, mk)}</g>
@@ -350,6 +358,8 @@ function thanksgivingCover() {
 }
 
 // ---------- write everything ----------
+module.exports = { svg, christmasCover, classicCover: thanksgivingCover };
+if (MAIN) {
 for (const v of ["a", "ab"]) {
   const V = WAYS[v];
   const dir = v === "a" ? "holly" : "festive";
@@ -381,3 +391,4 @@ write("festive/dot-grid-festive.svg", festiveDots());
 write("thanksgiving-playlist-cover.svg", svg(1024, 1024, thanksgivingCover()));
 fs.writeFileSync(path.join(OUT, "files.json"), JSON.stringify(files, null, 1));
 console.log(files.length, "files");
+}
